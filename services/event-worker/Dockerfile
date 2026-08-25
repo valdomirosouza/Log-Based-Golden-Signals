@@ -1,4 +1,4 @@
-FROM golang:1.26-alpine AS builder
+FROM golang:1.27-alpine AS builder
 # GOTOOLCHAIN=auto lets the Go command self-fetch the toolchain declared in go.mod's
 # `toolchain` directive if the base image bundles an older patch release. This keeps the
 # build resilient to the floating `golang:1.26-alpine` tag drifting to a Go patch level
